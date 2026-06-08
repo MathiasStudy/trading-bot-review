@@ -31,7 +31,7 @@ Use your broker's MCP or API tools to fetch:
 - Current account info (equity, buying power, cash)
 - Open positions (should be empty after hours)
 
-*(If using Alpaca MCP: `get_orders`, `get_account_info`, `get_all_positions`)*
+*(Use whatever order/account/position tools your broker's MCP or API exposes.)*
 
 Also read locally:
 - Bot log — tail last 200 lines
